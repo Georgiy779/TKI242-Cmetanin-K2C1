@@ -1,18 +1,22 @@
 #include <iostream>
-#include "Matrix.h"
-#include "Task1Exercise.h"
+#include <vector>
+#include "Medicine.h"
+#include "Drug.h"
 
-int main()
-{
-    const size_t size = 7;
-    mylib::Task1Exercise exercise(size);
+int main() {
+    std::vector<Medicine*> pharmacy;
 
-    exercise.getMatrix().fillRandom(-10, 10);
-    std::cout << "Source array:\n" << exercise.getMatrix().toString() << "\n";
+    pharmacy.push_back(new Drug("Paracetamol", "Pills", "2025-12-31", 50.0));
+    pharmacy.push_back(new Drug("Nurofen", "Gel", "2024-06-30", 150.0));
+    pharmacy.push_back(new Drug("Amoxicillin", "Capsules", "2023-11-15", 200.0));
 
-    exercise.performTask1();
+    for (const auto& med : pharmacy) {
+        std::cout << med->GetInfo() << std::endl;
+    }
 
-    std::cout << "After the task:\n" << exercise.getMatrix().toString() << "\n";
+    for (auto& med : pharmacy) {
+        delete med;
+    }
 
     return 0;
 }

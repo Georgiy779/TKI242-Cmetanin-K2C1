@@ -123,15 +123,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Exercise.cpp" />
+    <ClCompile Include="Drug.cpp" />
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="Matrix.cpp" />
-    <ClCompile Include="Task1Exercise.cpp" />
+    <ClCompile Include="Medicine.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Exercise.h" />
-    <ClInclude Include="Matrix.h" />
-    <ClInclude Include="Task1Exercise.h" />
+    <ClInclude Include="Drug.h" />
+    <ClInclude Include="Medicine.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
